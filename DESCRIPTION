@@ -32,5 +32,5 @@ Collate: tools.R strings.R environment.R vignettes.R packages.R
         methods-MIAME.R methods-AssayData.R
         methods-AnnotatedDataFrame.R methods-eSet.R
         methods-ExpressionSet.R methods-MultiSet.R methods-SnpSet.R
-        methods-NChannelSet.R anyMissing.R rowOp-methods.R
+        methods-NChannelSet.R rowOp-methods.R
         updateObjectTo.R methods-ScalarObject.R zzz.R

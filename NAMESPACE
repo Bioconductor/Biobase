@@ -50,7 +50,7 @@ exportMethods("[", "[[", "$", abstract, aggenv, aggfun,
               AnnotatedDataFrame,
               ExpressionSet)
 
-export(Aggregate, addVigs2WinMenu, anyMissing,
+export(Aggregate, addVigs2WinMenu,
        as.data.frame.ExpressionSet, assayDataNew,
        assayDataValidMembers, assayDataElementNames, assayDataElement,
        assayDataElementReplace, "assayDataElement<-", cache, copyEnv,
