@@ -86,7 +86,7 @@ is derived from \code{\link{MIAxE}}.}
    }
    Standard generic methods:
    \describe{
-     \item{\code{updateObject(object, \dots, verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link{updateObject}}}
+     \item{\code{updateObject(object, \dots, verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link[BiocGenerics]{updateObject}}}
      \item{\code{isCurrent(object)}}{Determine whether version of object is current. See \code{\link{isCurrent}}}
      \item{\code{isVersioned(object)}}{Determine whether object contains a 'version' string describing its structure . See \code{\link{isVersioned}}}
       \item{\code{show(MIAME)}:}{Renders information about the MIAME information }
