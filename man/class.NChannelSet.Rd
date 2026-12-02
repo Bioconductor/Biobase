@@ -99,8 +99,8 @@
       automatically created information about the class definition
       Biobase package version, and other information about the user
       system at the time the instance was created. See
-      \code{\link{classVersion}} and \code{\link{updateObject}} for
-      examples of use.
+      \code{\link{classVersion}} and \code{\link[BiocGenerics]{updateObject}}
+      for examples of use.
     }
   }
 }

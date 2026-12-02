@@ -69,7 +69,7 @@
 
    Derived from \code{\link{eSet-class}}:
    \describe{
-     \item{\code{updateObject(object, ..., verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link{updateObject}} and \code{\link{eSet}}}
+     \item{\code{updateObject(object, ..., verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link[BiocGenerics]{updateObject}} and \code{\link{eSet}}}
      \item{\code{isCurrent(object)}}{Determine whether version of object is current. See \code{\link{isCurrent}}}
      \item{\code{isVersioned(object)}}{Determine whether object contains a 'version' string describing its structure . See \code{\link{isVersioned}}}
      \item{\code{sampleNames(MultiSet)} and \code{sampleNames(MultiSet)<-}:}{See \code{\link{eSet-class}}}

@@ -141,7 +141,7 @@ ExpressionSet(assayData,
 
    Derived from \code{\link{eSet}}:
    \describe{
-     \item{\code{updateObject(object, ..., verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link{updateObject}} and \code{\link{eSet}}}
+     \item{\code{updateObject(object, ..., verbose=FALSE)}}{Update instance to current version, if necessary. See \code{\link[BiocGenerics]{updateObject}} and \code{\link{eSet}}}
      \item{\code{isCurrent(object)}}{Determine whether version of object is current. See \code{\link{isCurrent}}}
      \item{\code{isVersioned(object)}}{Determine whether object contains a 'version' string describing its structure . See \code{\link{isVersioned}}}
      \item{\code{assayData(ExpressionSet)}:}{See \code{\link{eSet}}}
@@ -168,7 +168,7 @@ ExpressionSet(assayData,
       by \code{new}; not to be called directly by the user.}
     \item{\code{updateObject(ExpressionSet)}:}{Update outdated versions
       of \code{ExpressionSet} to their current definition. See
-      \code{\link{updateObject}}, \code{\link{Versions-class}}.}
+      \code{\link[BiocGenerics]{updateObject}}, \code{\link{Versions-class}}.}
     \item{\code{validObject(ExpressionSet)}:}{Validity-checking method, ensuring
       that \code{exprs} is a member of
       \code{assayData}. \code{checkValidity(ExpressionSet)} imposes this
