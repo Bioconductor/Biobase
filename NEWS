@@ -1,3 +1,17 @@
+CHANGES IN VERSION 2.75.1
+-------------------------
+
+BUG FIXES
+
+    o Store the aaMap, geneCov, and geneData datasets as .rda files
+      instead of plain R source scripts in data/. The scripts were
+      sourced with sys.source() on every data(..., envir=envir) call,
+      which failed with "could not find function '<-'" whenever envir's
+      enclosing chain didn't reach base (e.g. envir=new.env(parent=
+      emptyenv())). Loading from .rda via load() does not have this
+      problem. The datasets are otherwise unchanged (identical() to
+      the previous versions). See #23.
+
 CHANGES IN VERSION 2.37
 -----------------------
 
